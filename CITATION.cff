@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "falakpy: Islamic Astronomy Toolkit for Python"
+abstract: >-
+  Python package for Islamic astronomical computation (Ilmu Falak):
+  qibla direction and solar alignment, prayer time calculation, and
+  lunar crescent (hilal) visibility modelling, built on Skyfield.
+type: software
+version: 1.0.0            # must match pyproject.toml and the release tag
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/msyazwanfaid/falakpy"
+url: "https://pypi.org/project/falakpy/"
+authors:
+  - family-names: Faid
+    given-names: Muhamad Syazwan
+    email: mdsyazwan@uthm.edu.my
+    affiliation: "Universiti Tun Hussein Onn Malaysia (UTHM)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - Islamic astronomy
+  - ilm al-falak
+  - hilal
+  - lunar crescent visibility
+  - qibla
+  - prayer times
+  - Skyfield
